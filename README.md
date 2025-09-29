@@ -12,7 +12,6 @@
 - **PCB Design**
 - **IoT & Sensors**
 - **Web Development**
-- **Hardware–Software Integration**
 - **Python** | **C++**
 
 ---
@@ -32,9 +31,8 @@ Patronus Charm:https://github.com/taniaajsph/esp32-patronus-charm
 
 ---
 
-> Believes every good project starts with a breadboard, a stubborn bug, and the persistence to see it through.
+> Believes every good project starts with a stubborn bug, and the persistence to see it through.
 
-🔬 **Currently:** Exploring small-scale PCB designs and rapid prototyping for embedded applications.
 
 ---
 
