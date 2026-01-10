@@ -1,7 +1,7 @@
 # Hi there, I'm Tania Joseph! 
 
 🎓 **ECE Student | Embedded Systems & IoT Explorer**  
-🌱 Currently unleashing magic in hardware-software integration and rapid prototyping!
+
 
 ---
 
